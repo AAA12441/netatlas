@@ -1,0 +1,15 @@
+export const NAV: { to: string; label: string; icon: string; group: string }[] = [
+  { to: '/', label: 'ホーム', icon: 'home', group: '' },
+  { to: '/terms', label: '用語図鑑', icon: 'book', group: '調べる' },
+  { to: '/devices', label: '機器図鑑', icon: 'device', group: '調べる' },
+  { to: '/commands', label: 'コマンド辞典', icon: 'terminal', group: '調べる' },
+  { to: '/compare', label: '技術比較', icon: 'compare', group: '調べる' },
+  { to: '/trouble', label: 'トラブルシューティング', icon: 'wrench', group: '調べる' },
+  { to: '/tools', label: '実務支援ツール', icon: 'tool', group: '使う' },
+  { to: '/sims', label: 'シミュレーター', icon: 'play', group: '使う' },
+  { to: '/roadmap', label: '学習ロードマップ', icon: 'map', group: '学ぶ' },
+  { to: '/study', label: '復習とテスト', icon: 'card', group: '学ぶ' },
+  { to: '/bookmarks', label: 'ブックマーク', icon: 'star', group: '学ぶ' },
+  { to: '/history', label: '学習履歴', icon: 'clock', group: '学ぶ' },
+  { to: '/settings', label: '設定', icon: 'gear', group: '' },
+];
